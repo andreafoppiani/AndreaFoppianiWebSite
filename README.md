@@ -77,7 +77,7 @@ For GitHub Pages:
 4. Select the main branch and root folder.
 5. Save the configuration.
 
-The current Vercel deployment uses `vercel.json` to set the Content Security Policy response header. The policy includes hashes for the inline style and script blocks in `index.html`; update the hashes whenever those blocks change. If deploying to another static host, configure the equivalent HTTP response header in that host's settings.
+The current Vercel deployment uses `vercel.json` to set the Content Security Policy and `X-Frame-Options` response headers. The policy includes hashes for the inline style and script blocks in `index.html`; update the hashes whenever those blocks change. If deploying to another static host, configure the equivalent HTTP response headers in that host's settings.
 
 ## License
 
